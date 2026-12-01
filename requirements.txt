@@ -11,3 +11,8 @@ chromadb
 pypdf
 python-docx
 unstructured
+docx2txt
+rank_bm25
+langchain-openai
+sentence-transformers
+python-multipart
