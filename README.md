@@ -64,26 +64,6 @@ These reduce risk but do not make the app production-ready (see Limitations).
 - **Hit Rate@6:** correct passage is in the top 6. **Top-1:** it is ranked first. **MRR@6:** average of 1 / position (0 if missing).
 - Time covers retrieval only, including the query embedding API call, after one warm-up search.
 
-**Compared with the baseline**
-
-| Setup | Questions ranked higher | Unchanged | Ranked lower |
-|---|---|---|---|
-| Hybrid | 8 | 11 | 1 |
-| Reranking | 10 | 7 | 3 |
-
-**Where it fails**
-
-- "Which library checks the data types behind the scenes?": reranking moved the correct passage out of the top 6, with and without hybrid.
-- "Which setting lets me allow websites using a text pattern?": hybrid alone lost the correct passage.
-- "How do I force the caller to supply a value in the URL?": the baseline missed it, and the other three setups found it.
-
-**What these results do not show**
-
-- 20 questions is a small set: one question changes a score by 0.05.
-- One document set and one timing run.
-- Only retrieval was measured, not the correctness of generated answers.
-- Hybrid added no further gain in these scores when combined with reranking. The app keeps it so exact terms are also searched.
-
 ## Getting started
 
 Developed with Python 3.14 on Windows.
