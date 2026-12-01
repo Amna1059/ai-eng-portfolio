@@ -1,0 +1,22 @@
+[
+  {"question": "Why must the fixed /users/me route be written before /users/{user_id}?", "phrase": "path operations* are evaluated in order"},
+  {"question": "How can one URL parameter capture a whole file location with slashes in it?", "phrase": "should match any *path*"},
+  {"question": "Which library checks the data types behind the scenes?", "phrase": "performed under the hood by"},
+  {"question": "Besides Swagger UI, what other documentation page do I get?", "phrase": "alternative API documentation (using ReDoc)"},
+  {"question": "What happens if a true/false URL setting receives the word maybe?", "phrase": "produces a `422` validation error"},
+  {"question": "Which words in a URL are read as a negative boolean?", "phrase": "(including case variations) are converted"},
+  {"question": "How do I force the caller to supply a value in the URL?", "phrase": "just not declare any default value"},
+  {"question": "Is it fine to send data in the body of a GET call?", "phrase": "has an undefined behavior"},
+  {"question": "How does FastAPI decide where each function argument is read from?", "phrase": "parameters will be recognized as follows"},
+  {"question": "Which Pydantic class do I extend to describe incoming data?", "phrase": "class that inherits from `BaseModel`"},
+  {"question": "Should HTTPException be returned or thrown?", "phrase": "you don't `return` it, you `raise` it"},
+  {"question": "What does RequestValidationError get used for internally?", "phrase": "internally raises a `RequestValidationError`"},
+  {"question": "Why is it risky to send the raw validation error text to users?", "phrase": "leaking a bit of information"},
+  {"question": "For which HTTPException should I register my custom handler?", "phrase": "register it for Starlette's `HTTPException`"},
+  {"question": "When is a bigger tool like Celery a better choice?", "phrase": "heavy background computation"},
+  {"question": "What do I call to queue a function that runs after the reply?", "phrase": "with the method `.add_task()`"},
+  {"question": "Why would I send an email only after replying to the user?", "phrase": "connecting to an email server and sending an email"},
+  {"question": "What parts together define an origin?", "phrase": "origin is the combination of protocol"},
+  {"question": "How long does a browser keep CORS responses by default?", "phrase": "Defaults to `600`"},
+  {"question": "Can I use a wildcard for allowed websites when cookies are enabled?", "phrase": "if `allow_credentials` is set to `True`"}
+]

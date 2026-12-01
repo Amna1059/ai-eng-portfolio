@@ -1,0 +1,13 @@
+.env
+venv/
+chroma_db/
+uploads/
+__pycache__/
+*.pyc
+eval/store_*/
+
+eval/
+try_azure.py
+try_rerank.py
+test_doc.txt
+node_modules/
