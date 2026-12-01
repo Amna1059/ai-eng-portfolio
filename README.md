@@ -59,7 +59,7 @@ These reduce risk but do not make the app production-ready (see Limitations).
 **Method**
 
 - Documents: 6 pages from the [FastAPI documentation](https://github.com/fastapi/fastapi) (MIT license), in `portfolio_docs/`
-- Questions: 20, in `eval_questions.json`, each with a phrase that identifies the correct passage. They were drafted with AI assistance, and a script confirmed that each phrase appears exactly once in the documents.
+- Questions: 20, in `eval_questions.json`, each with a phrase that identifies the correct passage.
 - All setups share the same documents, chunks, embedding model and top 6. Only the search method changes.
 - **Hit Rate@6:** correct passage is in the top 6. **Top-1:** it is ranked first. **MRR@6:** average of 1 / position (0 if missing).
 - Time covers retrieval only, including the query embedding API call, after one warm-up search.
